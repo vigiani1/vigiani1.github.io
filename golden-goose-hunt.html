@@ -133,12 +133,12 @@ footer{border-top:1px solid rgba(212,175,55,.25);padding:28px 0 44px;text-align:
 <input id="pull-email" name="email" type="email" required>
 <label for="pull-pack">Which pack did it come from?</label>
 <input id="pull-pack" name="Pack" placeholder="e.g. Golden Goose Hunt 18K, Sterling Edition">
-<label for="pull-file">Photo or video of your hit</label>
+<label for="pull-file">Photo or video of your hit (10 MB max — short video or photo works best)</label>
 <input id="pull-file" name="attachment" type="file" accept="image/*,video/*" required>
 <button class="btn" type="submit" style="border:0;cursor:pointer;margin-top:24px">Upload My Pull</button>
 </form>
 </section>
-<script>if(new URLSearchParams(location.search).get('submitted')==='1'){document.getElementById('submitted').style.display='block';}</script></section>
+<script>var q=new URLSearchParams(location.search);if(q.get('submitted')==='1'){var e=document.getElementById('submitted');if(e)e.style.display='block';}if(q.get('pull')==='1'){alert('Thanks — your pull was submitted to OG Ripz.');}</script></section>
 <footer>OG Ripz · Golden Goose Hunt · 18K Gold Edition</footer>
 </div>
 </body>
