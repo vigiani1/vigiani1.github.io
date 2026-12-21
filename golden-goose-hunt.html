@@ -115,6 +115,7 @@ footer{border-top:1px solid rgba(212,175,55,.25);padding:28px 0 44px;text-align:
 <textarea id="offer-plan" name="How they will offer the set" required></textarea>
 <label for="why">Why should OG Ripz approve you?</label>
 <textarea id="why" name="Why OG Ripz should approve them" required></textarea>
+<script>(function(){var boxes=[].slice.call(document.querySelectorAll('input[name="Auction platforms"]'));function check(){var any=boxes.some(function(b){return b.checked});boxes[0].setCustomValidity(any?'':'Select at least one platform.');}boxes.forEach(function(b){b.addEventListener('change',check)});check();})();</script>
 <button class="btn" type="submit">Submit application</button>
 <p class="fine">Applications are reviewed by OG Ripz. If approved, a meeting will be scheduled to discuss auction guidelines for the 18K edition card auction. Price will be disclosed before any buying commitment is made.</p>
 </form>
@@ -123,5 +124,5 @@ footer{border-top:1px solid rgba(212,175,55,.25);padding:28px 0 44px;text-align:
 <script>var q=new URLSearchParams(location.search);if(q.get('submitted')==='1'){var e=document.getElementById('submitted');if(e)e.style.display='block';}if(q.get('pull')==='1'){alert('Thanks — your pull was submitted to OG Ripz.');}</script></section>
 <footer>OG Ripz · Golden Goose Hunt · 18K Gold Edition</footer>
 </div>
-</body>
+<script>document.querySelectorAll('input[required],textarea[required],select[required]').forEach(function(f){var l=f.id?document.querySelector('label[for="'+f.id+'"]'):null;if(!l){var e=f.previousElementSibling;while(e&&e.tagName!=='LABEL')e=e.previousElementSibling;l=e}if(l&&!l.querySelector('.req')){var s=document.createElement('span');s.className='req';s.textContent=' *';s.style.color='#e33';l.appendChild(s)}})</script></body>
 </html>
