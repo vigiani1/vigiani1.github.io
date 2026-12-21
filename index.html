@@ -201,14 +201,14 @@ footer .cols{display:flex;justify-content:space-between;gap:26px;flex-wrap:wrap}
     </div>
   </div>
 </section>
-<section id="share-your-pull"><div class="wrap"><section class="ogform" id="share-your-pull">
+<section id="share-your-pull"><div class="wrap"><section class="ogform">
 <h2>Share Your <span class="gold">Pull</span></h2>
 <p class="sub">Ripped a pack? Show us the hit</p>
 <p style="text-align:center">Upload a photo or video of the hit you pulled from an OG Ripz pack. The best pulls get featured in Community Pulls.</p>
 <form class="ogform" action="https://formsubmit.co/hello@ogripz.com" method="POST" enctype="multipart/form-data">
 <input type="hidden" name="_subject" value="OG Ripz pull submission">
 <input type="hidden" name="_template" value="table">
-<input type="hidden" name="_next" value="https://ogripz.com/golden-goose-hunt.html?pull=1">
+<input type="hidden" name="_next" value="https://ogripz.com/?pull=1#share-your-pull">
 <label for="pull-name">Your name or handle</label>
 <input id="pull-name" name="Name or handle" required>
 <label for="pull-email">Email address</label>
@@ -262,8 +262,8 @@ footer .cols{display:flex;justify-content:space-between;gap:26px;flex-wrap:wrap}
 <input type="hidden" name="_subject" value="OG Ripz host inquiry"><input type="hidden" name="_template" value="table"><input type="hidden" name="_next" value="https://ogripz.com/?host=1">
 <label>Full name</label><input name="Full name" required>
 <label>Email address</label><input name="email" type="email" required>
-<label>Phone number</label><input name="Phone">
-<label>Platforms you stream / auction on</label><input name="Platforms" placeholder="Whatnot, eBay Live, TikTok Live...">
+<label>Phone number</label><input name="Phone" required>
+<label>Platforms you stream / auction on</label><input name="Platforms" placeholder="Whatnot, eBay Live, TikTok Live..." required>
 <label>Exact channel name / handle</label><input name="Channel" placeholder="@yourchannel — link if you have it" required>
 <label>What are you interested in?</label><select name="Interest"><option>Wholesale boxes</option><option>Consignment</option><option>Golden Goose Hunt set</option><option>Not sure yet</option></select>
 <label>Tell us about your show</label><textarea name="About your show" rows="3" placeholder="Show schedule, audience size, what you rip now"></textarea>
