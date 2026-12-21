@@ -318,5 +318,5 @@ stage.addEventListener('mouseleave',()=>hover=false);
 const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting)e.target.classList.add('in')}),{threshold:.15});
 document.querySelectorAll('.reveal').forEach(el=>io.observe(el));
 </script>
-</body>
+<script>document.querySelectorAll('input[required],textarea[required],select[required]').forEach(function(f){var l=f.id?document.querySelector('label[for="'+f.id+'"]'):null;if(!l){var e=f.previousElementSibling;while(e&&e.tagName!=='LABEL')e=e.previousElementSibling;l=e}if(l&&!l.querySelector('.req')){var s=document.createElement('span');s.className='req';s.textContent=' *';s.style.color='#e33';l.appendChild(s)}})</script></body>
 </html>
